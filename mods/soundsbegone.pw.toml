@@ -1,13 +1,13 @@
 name = "Sounds Be Gone!"
-filename = "soundsbegone-fabric-1.5.2+mc26.2.jar"
+filename = "soundsbegone-fabric-1.6.0+mc26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/FOIvwGKz/versions/K2Td7VnS/soundsbegone-fabric-1.5.2%2Bmc26.2.jar"
+url = "https://cdn.modrinth.com/data/FOIvwGKz/versions/Evz613Ul/soundsbegone-fabric-1.6.0%2Bmc26.3.jar"
 hash-format = "sha512"
-hash = "b411c81d484d5b0655dc012e74623553aed7ebb2ca8755826496b2ad1c8dbfc95379453bee264b555c55ac09eb26da5a63d0efc38b34952be11c764692df0454"
+hash = "9cec5c435dcbd3629badc45165cf3125b99ec590278c55693652a78410e1311caf65a3d88b76720209c259fcc9a601c3023cedfc8e442b4c3b77aa53bbcfb7e6"
 
 [update]
 [update.modrinth]
 mod-id = "FOIvwGKz"
-version = "K2Td7VnS"
+version = "Evz613Ul"
